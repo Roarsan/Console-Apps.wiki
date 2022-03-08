@@ -9,10 +9,14 @@ Welcome to the Console-Apps wiki!
 ## Course: {BSc (Hons) Computing}
 A paragraph of your interests in computing and why you enrolled in your course
 
-## CO452 Lesson : {Fri 13:00 Derek}
-1. [App21-01-Enrollments]()   
-2. [App21-02-Grades]()   
-3. [App21-03-Products]()
-4. [App21-04-Stock]()
-5. [App21-05-Songs]()
-5. [App21-06-Zuul]()
+## CO453 Lesson : {Thursday 13:00 Nick}
+1. [App21-01-Distance Converter]()   
+2. [App21-02-BMI Calculator]()   
+3. [App21-03-Students Marks]()
+4. [App21-04-Social Network]()
+5. [App21-05-R-P-S Game]()
+
+
+
+
+
