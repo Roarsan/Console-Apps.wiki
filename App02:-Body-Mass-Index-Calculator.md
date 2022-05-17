@@ -55,7 +55,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Please replace this example console screen shot*    
 
 ![BMI Calculator](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/AP2SC.png) 
-![BMI Calculator](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/AP2SC.png)     
+![BMI Calculator](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/APP2SC2.png)     
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
@@ -79,8 +79,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. User Interface Needs Improvement
+2. Needs To have More Input Info like age,name etc
+3. No switch button for app in the middle of calculation
+4. No User Authentication
+5. Sign In Option Not Available
