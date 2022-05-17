@@ -54,7 +54,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 *Please replace this example console screen shot*    
 
-![BMI Calculator](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/AP2SC.png)    
+![BMI Calculator](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/AP2SC.png) 
+![BMI Calculator](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/AP2SC.png)     
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
