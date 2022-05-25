@@ -34,8 +34,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 ![App03](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App%203Sc%201.png)
-![App03](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App%203Sc%201.png)
-v
+![App03](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App3SC2.png)
+![App03](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App3SC2.png)
 
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
