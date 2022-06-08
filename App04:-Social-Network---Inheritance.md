@@ -32,8 +32,9 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
+!(https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4SC1.png)
 ### Black Box Testing
+
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
