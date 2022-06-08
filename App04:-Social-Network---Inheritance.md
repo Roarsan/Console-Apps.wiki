@@ -32,7 +32,14 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-!![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4SC1.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4SC1.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4Sc2.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4SC3.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/AppSC4.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4SC5.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4Sc6.png)
+![Screen Shots](https://github.com/Roarsan/Console-Apps/blob/master/ConsoleAppProject/Images/App4SC7.png)
+
 ### Black Box Testing
 
 *NONE*
