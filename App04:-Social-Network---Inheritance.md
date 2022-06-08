@@ -45,8 +45,8 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. No Graphical USer Interafce
+2. It only allows one post at a time
+3. User need to knoe post id to comment or like
+4. User Interface Can Be Improved
+5. Needs Authentication.
